@@ -1,0 +1,6 @@
+{
+  "name": "Kavar Akshar Portfolio",
+  "description": "A high-performance, dark monochrome portfolio website for Kavar Akshar, an engineering student and developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
